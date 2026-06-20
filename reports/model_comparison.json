@@ -1,0 +1,104 @@
+{
+  "test_set_metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.705625,
+      "precision": 0.71900826446281,
+      "recall": 0.7776536312849162,
+      "f1_score": 0.7471819645732689,
+      "roc_auc": 0.7809833987083481
+    },
+    "Decision Tree": {
+      "accuracy": 0.684375,
+      "precision": 0.6808905380333952,
+      "recall": 0.8201117318435754,
+      "f1_score": 0.7440446021287379,
+      "roc_auc": 0.7449304647569238
+    },
+    "Random Forest": {
+      "accuracy": 0.7125,
+      "precision": 0.7172827172827173,
+      "recall": 0.8022346368715084,
+      "f1_score": 0.7573839662447257,
+      "roc_auc": 0.7751844367843417
+    }
+  },
+  "cross_validation_roc_auc": {
+    "Logistic Regression": {
+      "mean": 0.7761873117820149,
+      "std": 0.009605992527851543,
+      "folds": [
+        0.7674202622924837,
+        0.7906636554538611,
+        0.7828804627758628,
+        0.7751456039951582,
+        0.7648265743927094
+      ]
+    },
+    "Decision Tree": {
+      "mean": 0.7270533307346356,
+      "std": 0.00933965997474632,
+      "folds": [
+        0.7325559649748405,
+        0.7412496533143151,
+        0.713719244027101,
+        0.7220991691541343,
+        0.7256426222027871
+      ]
+    },
+    "Random Forest": {
+      "mean": 0.7624879353660392,
+      "std": 0.009576513631112508,
+      "folds": [
+        0.7536812076548199,
+        0.7787059709180237,
+        0.7674868259439757,
+        0.7591085676622875,
+        0.7534571046510892
+      ]
+    }
+  },
+  "best_model": "Logistic Regression",
+  "n_train": 6400,
+  "n_test": 1600,
+  "n_features": 34,
+  "feature_columns": [
+    "age",
+    "annual_income",
+    "employment_length_years",
+    "loan_amount",
+    "loan_term_months",
+    "existing_debt",
+    "monthly_debt_payments",
+    "credit_history_years",
+    "num_open_accounts",
+    "num_credit_inquiries_2yr",
+    "num_late_payments_2yr",
+    "num_derogatory_marks",
+    "credit_utilization",
+    "savings_balance",
+    "debt_to_income",
+    "loan_to_income",
+    "existing_debt_to_income",
+    "savings_to_loan",
+    "delinquency_score",
+    "inquiries_per_account",
+    "avg_account_age",
+    "log_annual_income",
+    "log_loan_amount",
+    "log_existing_debt",
+    "log_savings_balance",
+    "home_ownership_MORTGAGE",
+    "home_ownership_OWN",
+    "home_ownership_RENT",
+    "purpose_business",
+    "purpose_debt_consolidation",
+    "purpose_home_improvement",
+    "purpose_major_purchase",
+    "purpose_medical",
+    "purpose_other"
+  ],
+  "class_balance": {
+    "good_1": 0.559125,
+    "bad_0": 0.440875
+  }
+}
